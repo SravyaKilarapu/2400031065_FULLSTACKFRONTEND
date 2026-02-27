@@ -1,0 +1,377 @@
+/* Layout */
+
+.student-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+}
+
+.sidebar {
+  width: 220px;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #334155;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background: #475569;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.report-btn {
+  padding: 8px 16px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.report-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Cards */
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* ========================= */
+/* SEMESTER TABLE DESIGN */
+/* ========================= */
+
+.semester-card {
+  border-left: 6px solid #3b82f6;
+}
+
+.semester-card h3 {
+  color: #1d4ed8;
+}
+
+.semester-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.semester-card th {
+  background: #dbeafe;
+  color: #1e3a8a;
+  padding: 12px;
+  text-align: left;
+}
+
+.semester-card td {
+  padding: 12px;
+}
+
+.semester-card tbody tr:nth-child(even) {
+  background: #f1f5f9;
+}
+
+.semester-card tbody tr:hover {
+  background: #e0f2fe;
+  transition: 0.3s;
+}
+
+/* ========================= */
+/* SUBJECT TABLE DESIGN */
+/* ========================= */
+
+.subject-card {
+  border-left: 6px solid #10b981;
+}
+
+.subject-card h3 {
+  color: #047857;
+}
+
+.subject-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.subject-card th {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 12px;
+  text-align: left;
+}
+
+.subject-card td {
+  padding: 12px;
+}
+
+.subject-card tbody tr:nth-child(even) {
+  background: #f0fdf4;
+}
+
+.subject-card tbody tr:hover {
+  background: #bbf7d0;
+  transition: 0.3s;
+}
+
+/* Summary cards */
+
+.marks-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
+
+.summary-card.blue {
+  background: #3b82f6;
+}
+
+.summary-card.green {
+  background: #22c55e;
+}
+
+.summary-card.purple {
+  background: #8b5cf6;
+}
+
+.summary-card.red {
+  background: #ef4444;
+}
+/* ========================= */
+/* ATTENDANCE PREMIUM DESIGN */
+/* ========================= */
+
+.attendance-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.attendance-card {
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  position: relative;
+  transition: 0.3s;
+}
+
+.attendance-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* Circle Card */
+
+.circle-card {
+  text-align: center;
+}
+
+.attendance-percentage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+/* Risk Card */
+
+.risk-card h3 {
+  margin-bottom: 20px;
+}
+
+.risk-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.risk-desc {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Details Card */
+
+.details-card h3 {
+  margin-bottom: 20px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+/* ========================= */
+/* COLORED ATTENDANCE TABLE */
+/* ========================= */
+
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.card th {
+  background: linear-gradient(to right, #1e40af, #2563eb);
+  color: white;
+  padding: 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.card td {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.card tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.card tbody tr:hover {
+  background: #e0f2fe;
+  transition: 0.3s;
+}
+
+/* Attendance Status Colors */
+
+.att-good {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.att-average {
+  background: #fef3c7;
+  color: #b45309;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.att-low {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+
+.welcome-text {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+}
+/* ========================= */
+/* TOP RIGHT PROFILE BUTTON */
+/* ========================= */
+
+
+.welcome-text {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+
+
+.welcome-text {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+
+
+
+
+
+/* Dropdown */
+
+.logout-dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 10px;
+  width: 120px;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.logout-dropdown button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: #ef4444;
+}
+
+.logout-dropdown {
+  position: absolute;
+  top: 95px;
+  right: 0;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
